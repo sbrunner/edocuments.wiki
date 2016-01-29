@@ -1,9 +1,11 @@
-* https://bitbucket.org/jorkar/autoupgrade
 * test destination filename existence
 * show progress
 * show commands
 * show errors
 * show generated image
+* the application icon
+* https://bitbucket.org/jorkar/autoupgrade
+* the installation
 
 fullscreen:
     - http://stackoverflow.com/questions/1732935/pyqt-display-fullscreen-image
