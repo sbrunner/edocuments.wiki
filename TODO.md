@@ -7,6 +7,7 @@
 * https://bitbucket.org/jorkar/autoupgrade
 * the installation
 * the about
+* increment page number
 
 fullscreen:
     - http://stackoverflow.com/questions/1732935/pyqt-display-fullscreen-image
