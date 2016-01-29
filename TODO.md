@@ -1,10 +1,9 @@
-* show progress
-* show commands
-* show errors
 * show generated image
-* the application icon
+* add a application icon
 * https://bitbucket.org/jorkar/autoupgrade
 * the installation
+* show commands
+* show errors
 * the about
 * increment page number
 
