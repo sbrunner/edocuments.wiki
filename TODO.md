@@ -1,4 +1,3 @@
-* test destination filename existence
 * show progress
 * show commands
 * show errors
@@ -20,3 +19,5 @@ image:
 * update index
 
 * optimise all images
+
+i18n: http://stackoverflow.com/questions/29368735/pyqt5-internationalization-porblem-with-variables
