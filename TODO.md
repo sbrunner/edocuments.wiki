@@ -1,17 +1,10 @@
-* show generated image
-* add a application icon
+* add an application icon
 * https://bitbucket.org/jorkar/autoupgrade
 * the installation
 * show commands
 * show errors
 * the about
 * increment page number
-
-fullscreen:
-    - http://stackoverflow.com/questions/1732935/pyqt-display-fullscreen-image
-image:
-    - http://python.6.x6.nabble.com/QGraphicsView-to-display-a-png-td1913195.html
-    - http://stackoverflow.com/questions/8687723/pyqthow-do-i-display-a-image-properly
 
 * search
 * cleanup index
