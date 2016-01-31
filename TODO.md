@@ -1,4 +1,3 @@
-* increment page number
 * add an application icon
 * do the installation
 * show the commands
