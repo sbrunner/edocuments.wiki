@@ -1,6 +1,5 @@
 * add an application icon
 * do the installation
-* show the commands
 * show the errors
 
 * add an about
