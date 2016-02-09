@@ -1,4 +1,4 @@
-* add an application icon
+
 * do the installation
 * show the errors
 
