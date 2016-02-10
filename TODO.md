@@ -1,5 +1,3 @@
-* show the errors
-
 * post process
 * search
 * cleanup index
