@@ -1,4 +1,3 @@
-* post process
 * search
 * cleanup index
 * update index
