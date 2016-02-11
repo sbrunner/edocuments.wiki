@@ -3,10 +3,12 @@
 * update on modification date change
 * cleanup index
 
+----
 
 * auto rotate all images
 * optimize all images
 
+----
 
 * add an about
 
