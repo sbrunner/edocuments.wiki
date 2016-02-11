@@ -1,6 +1,6 @@
 * search
+* update on modification date change
 * cleanup index
-* update index
 
 * auto rotate all images
 * optimize all images
