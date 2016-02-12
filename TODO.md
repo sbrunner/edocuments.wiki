@@ -1,4 +1,3 @@
-* search
 * delete the index
 * update on modification date change
 * cleanup index
