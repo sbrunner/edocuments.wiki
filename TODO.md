@@ -10,6 +10,7 @@
 
 ----
 
+* add suggest: http://whoosh.readthedocs.org/en/latest/api/searching.html?highlight=suggest#whoosh.searching.Searcher.suggest
 * autocomplete search field
 * cleanup index
 * add an about
