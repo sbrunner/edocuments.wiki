@@ -1,7 +1,6 @@
 * delete the index
 * update on modification date change
-* cleanup index
-* confirm install
+* add repository / filter results
 
 ----
 
@@ -10,6 +9,7 @@
 
 ----
 
+* cleanup index
 * add an about
 
 
