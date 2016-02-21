@@ -1,10 +1,9 @@
-* delete the index
-* update on modification date change
 * add repository / filter results
 
 ----
 
 * manage focus
+* change the ui of the results (highlight in the results)
 * auto rotate all images
 * optimize all images
 * optimise index in the menu
