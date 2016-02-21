@@ -4,11 +4,13 @@
 
 ----
 
+* manage focus
 * auto rotate all images
 * optimize all images
 
 ----
 
+* autocomplete search field
 * cleanup index
 * add an about
 
