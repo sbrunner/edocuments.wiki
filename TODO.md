@@ -7,6 +7,7 @@
 * manage focus
 * auto rotate all images
 * optimize all images
+* optimise index in the menu
 
 ----
 
