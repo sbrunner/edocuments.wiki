@@ -10,8 +10,8 @@
 
 ----
 
-* add suggest: http://whoosh.readthedocs.org/en/latest/api/searching.html?highlight=suggest#whoosh.searching.Searcher.suggest
-* autocomplete search field
+* add suggest: http://whoosh.readthedocs.org/en/latest/api/searching.html?highlight=suggest#whoosh.searching.Searcher.suggest, http://doc.qt.io/qt-5/qcompleter.html#details
+* autocomplete search field http://doc.qt.io/qt-5/qcompleter.html#details
 * cleanup index
 * add an about
 
