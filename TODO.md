@@ -1,12 +1,12 @@
 * add repository / filter results
+* add md5sum
 
 ----
 
 * manage focus
-* change the ui of the results (highlight in the results)
 * auto rotate all images
 * optimize all images
-* optimise index in the menu
+* clean index in the menu
 
 ----
 
