@@ -1,8 +1,7 @@
-* add repository / filter results
-* add md5sum
 
 ----
 
+* manage document move with md5
 * manage focus
 * auto rotate all images
 * optimize all images
