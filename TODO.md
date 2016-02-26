@@ -1,4 +1,3 @@
-* fix error box
 
 ----
 
