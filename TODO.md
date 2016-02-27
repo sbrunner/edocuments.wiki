@@ -6,6 +6,8 @@
 * auto rotate all images
 * optimize all images
 * clean index in the menu
+* mange double click
+* mange copy
 
 ----
 
