@@ -1,4 +1,6 @@
 
+* icon in .local/share/icons/
+
 ----
 
 * manage document move with md5
