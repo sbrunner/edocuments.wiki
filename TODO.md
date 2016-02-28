@@ -1,8 +1,5 @@
 
 * icon in .local/share/icons/
-
-----
-
 * manage document move with md5
 * manage focus
 * auto rotate all images
