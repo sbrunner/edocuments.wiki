@@ -1,10 +1,8 @@
 
-* icon in .local/share/icons/
 * manage document move with md5
 * manage focus
 * auto rotate all images
 * optimize all images
-* clean index in the menu
 * mange double click
 * mange copy
 
