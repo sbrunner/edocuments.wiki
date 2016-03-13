@@ -1,8 +1,8 @@
 
 * manage document move with md5
-* manage focus
 * auto rotate all images
 * optimize all images
+* manage focus
 * mange double click
 * mange copy
 
