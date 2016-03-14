@@ -5,6 +5,7 @@
 * manage focus
 * mange double click
 * mange copy
+* merge PDF
 
 ----
 
