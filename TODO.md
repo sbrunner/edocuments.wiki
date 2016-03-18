@@ -1,5 +1,6 @@
 
 * manage document move with md5
+* manage multipage PDF: http://stackoverflow.com/questions/24613347/display-pdf-file-with-qwebview
 * auto rotate all images
 * optimize all images
 * manage focus
