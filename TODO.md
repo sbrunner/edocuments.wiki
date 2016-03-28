@@ -5,7 +5,9 @@
 * support inline task
 * first inplace: => cp to tmp
 * add filename in tmp files
+
 ----
+
 * on open file cancel don't reset the field
 * manage document move with md5
 * manage multipage PDF: http://stackoverflow.com/questions/24613347/display-pdf-file-with-qwebview
