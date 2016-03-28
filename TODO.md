@@ -1,8 +1,13 @@
+* support metadata set
+* support move
+* support jinja
+* auto get metadata
+* support inline task
 
+----
+* on open file cancel don't reset the field
 * manage document move with md5
 * manage multipage PDF: http://stackoverflow.com/questions/24613347/display-pdf-file-with-qwebview
-* auto rotate all images
-* optimize all images
 * manage focus
 * mange double click
 * mange copy
