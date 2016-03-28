@@ -3,7 +3,8 @@
 * support jinja
 * auto get metadata
 * support inline task
-
+* first inplace: => cp to tmp
+* add filename in tmp files
 ----
 * on open file cancel don't reset the field
 * manage document move with md5
