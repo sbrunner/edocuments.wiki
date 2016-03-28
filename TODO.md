@@ -9,6 +9,10 @@
 ----
 
 * on open file cancel don't reset the field
+* error during the scan should close the progress bar
+
+----
+
 * manage document move with md5
 * manage multipage PDF: http://stackoverflow.com/questions/24613347/display-pdf-file-with-qwebview
 * manage focus
