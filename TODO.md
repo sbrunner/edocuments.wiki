@@ -10,6 +10,7 @@
 
 * on open file cancel don't reset the field
 * error during the scan should close the progress bar
+* check destination with and without postprocess
 
 ----
 
