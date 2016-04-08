@@ -6,7 +6,7 @@
 ----
 
 * manage document move with md5
-* manage multipage PDF: http://stackoverflow.com/questions/24613347/display-pdf-file-with-qwebview
+* manage multipage PDF: http://stackoverflow.com/questions/24613347/display-pdf-file-with-qwebview, https://pypi.python.org/pypi/Promises
 * manage focus
 * mange double click
 * mange copy
